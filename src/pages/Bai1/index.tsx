@@ -14,12 +14,12 @@ import {
 import { PageContainer } from '@ant-design/pro-layout';
 import { useModel } from 'umi';
 import type { IColumn } from '@/components/Table/typing';
-import { DeleteOutlined, PlusOutlined, SearchOutlined, EditOutlined } from '@ant-design/icons';
+import { DeleteOutlined, PlusOutlined, SearchOutlined } from '@ant-design/icons';
 
 const Bai1 = () => {
 	// 1. Kết nối với Model
 	// Lưu ý: Nếu báo lỗi ở dòng này, hãy kiểm tra file src/models/quanlysanpham.ts đã có chưa
-	const model = useModel('bai1');
+	const model = useModel('quanlysanpham');
 
 	// Xử lý an toàn: Nếu model chưa load được hoặc null thì lấy giá trị mặc định
 	const data = model?.data || [];
