@@ -48,6 +48,12 @@
     icon: 'OrderedListOutlined',
     component: './Bai1',
   },
+	{
+		path: '/bai-2',
+		name: 'QuanLyKinhDoanh',
+		icon: 'ShopOutlined',
+		component: './Bai2',
+	},
 
 	// DANH MUC HE THONG
 	// {
