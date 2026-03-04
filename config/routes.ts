@@ -42,6 +42,18 @@
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
+  {
+    path: 'doan-so',
+    name: 'GameDoanSo',
+    component: './DoanSo',
+    icon: 'QuestionOutlined'
+  },
+  {
+    path:'quan-li-hoc-tap',
+    name: 'QuanLiHocTap',
+    component: './QuanLiHocTap',
+    icon: 'BookOutlined'
+  },
 
 	// DANH MUC HE THONG
 	// {
