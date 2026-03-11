@@ -42,6 +42,18 @@
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
+  {
+    path: '/oan-tu-ti',
+    name: 'OanTuTi',
+    icon: 'ScissorOutlined',
+    component: './OanTuTi',
+  },
+  {
+    path: 'ngan-hang-cau-hoi',
+    name: 'NganHangCauHoi',
+    icon: 'QuestionOutlined',
+    component: './NganHangCauHoi',
+  },
 
 	// DANH MUC HE THONG
 	// {
