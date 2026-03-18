@@ -42,6 +42,12 @@
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
+  {
+    path: '/dat-lich',
+    name: 'DatLich',
+    icon: 'CalendarOutlined',
+    component: './DatLichDichVu',
+  },
 
 	// DANH MUC HE THONG
 	// {
