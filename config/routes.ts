@@ -42,6 +42,12 @@
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
+  {
+    path: '/quan-ly-van-bang',
+    name: 'QuanLyVanBang',
+    icon: 'FileTextOutlined',
+    component: './QuanLyVanBang'
+  },
 
 	// DANH MUC HE THONG
 	// {
