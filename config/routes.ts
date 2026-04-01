@@ -42,6 +42,11 @@
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
+  {
+    path: '/quan-li-clb',
+    name: 'QuanLyCauLacBo',
+    component: './QuanLyCauLacBo'
+  },
 
 	// DANH MUC HE THONG
 	// {
