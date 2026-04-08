@@ -42,6 +42,11 @@
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
+  {
+    path: '/quan-ly-du-lich',
+    name: 'QuanLyDuLich',
+    component: 'QuanLyDuLich',
+  },
 
 	// DANH MUC HE THONG
 	// {
