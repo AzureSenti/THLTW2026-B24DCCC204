@@ -42,6 +42,12 @@
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
+  {
+    path: '/quan-li-don-hang',
+    name: 'Quản lý đơn hàng',
+    component: './QuanLyDonHang',
+    icon: 'ShopOutlined'
+  },
 
 	// DANH MUC HE THONG
 	// {
