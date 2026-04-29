@@ -42,6 +42,11 @@
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
+  {
+    path: 'the-thao',
+    name: 'Thể thao',
+    component: './TheThao'
+  },
 
 	// DANH MUC HE THONG
 	// {
